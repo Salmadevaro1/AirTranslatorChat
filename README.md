@@ -29,7 +29,7 @@
 - **Мой язык** — на какой язык переводить входящие сообщения.
 - **Язык собеседника** — «авто»: определяется по его сообщениям и запоминается для каждого окна/контакта. Можно выбрать вручную.
 - **Горячие клавиши** — переназначаются: нажми на кнопку с клавишей и введи новое сочетание.
-- **F9** — перевод из буфера обмена: выдели текст в чате, нажми Ctrl+C, затем F9. Резервный способ, если F8 не копирует выделение.
+- **Ctrl+Shift+F9** — перевод из буфера обмена: выдели текст в чате, нажми Ctrl+C, затем Ctrl+Shift+F9. Резервный способ, если F8 не копирует выделение. Сочетание выбрано так, чтобы не конфликтовать с F9 голосового Air Translator; его можно переназначить.
 - **RU / EN** — переключатель языка интерфейса в правом верхнем углу.
 - **Ещё** — о программе и ссылка на наш голосовой переводчик Air Translator.
 
@@ -37,7 +37,7 @@
 
 - **Демо:** 14 дней, 100 сообщений в день. Нерастраченные сообщения на следующий день не переносятся.
 - **PRO:** L$500 — бессрочная лицензия, ключ приходит в IM после покупки на Second Life Marketplace.
-- Ключ вставляется кнопкой **«Лицензия»** внизу окна: вставь ключ (начинается с `ATC1-`) и нажми **«Активировать»**. Статус в шапке: DEMO или PRO.
+- Ключ вставляется кнопкой **«Лицензия»** внизу окна: вставь ключ (начинается с `ATC1-`) и нажми **«Активировать»**. Статус в шапке: DEMO или PRO. Можно вставить всё сообщение из IM целиком или нажать «Вставить» — ключ найдётся сам.
 
 ## Требования
 
@@ -49,8 +49,8 @@
 
 - F7 работает с активным полем ввода: курсор должен быть в поле чата/IM.
 - F8 переводит выделенный текст — сначала выдели сообщение мышью.
-- Если F8 пишет «ничего не выделено», некоторые окна Firestorm не отдают выделение по программному Ctrl+C: выдели текст, нажми Ctrl+C вручную, затем F9.
-- Автоматического перевода каждого входящего сообщения пока нет: перевод входящих — по F8 или F9.
+- Если F8 пишет «ничего не выделено», некоторые окна Firestorm не отдают выделение по программному Ctrl+C: выдели текст, нажми Ctrl+C вручную, затем Ctrl+Shift+F9.
+- Автоматического перевода каждого входящего сообщения пока нет: перевод входящих — по F8 или Ctrl+Shift+F9.
 
 ---
 
@@ -83,7 +83,7 @@ No manual copy-paste.
 - **My language** — the language incoming messages are translated into.
 - **Their language** — "auto": detected from their messages and remembered per window/contact. You can also pick it manually.
 - **Hotkeys** — rebindable: click the key button and press a new shortcut.
-- **F9** — translate the clipboard: select text in chat, press Ctrl+C, then F9. Fallback if F8 cannot copy the selection.
+- **Ctrl+Shift+F9** — translate the clipboard: select text in chat, press Ctrl+C, then Ctrl+Shift+F9. Fallback if F8 cannot copy the selection. This shortcut does not clash with F9 of the voice Air Translator; it is rebindable.
 - **RU / EN** — interface language switch in the top-right corner.
 - **More** — about the app and a link to our voice translator Air Translator.
 
@@ -91,7 +91,7 @@ No manual copy-paste.
 
 - **Demo:** 14 days, 100 messages per day. Unused messages do not carry over to the next day.
 - **PRO:** L$500 lifetime license, key delivered in IM after purchase on the Second Life Marketplace.
-- The key is entered with the **"Licence"** button at the bottom of the window: paste the key (it starts with `ATC1-`) and press **"Activate"**. The status is shown in the header: DEMO or PRO.
+- The key is entered with the **"Licence"** button at the bottom of the window: paste the key (it starts with `ATC1-`) and press **"Activate"**. The status is shown in the header: DEMO or PRO. You can paste the whole IM message or press "Paste" — the key is found automatically.
 
 ## Requirements
 
@@ -103,5 +103,5 @@ No manual copy-paste.
 
 - F7 works with the active input field: the cursor must be in the chat/IM box.
 - F8 translates the selected text — select the message with the mouse first.
-- If F8 says "nothing selected", some Firestorm windows do not expose the selection to a programmatic Ctrl+C: select the text, press Ctrl+C manually, then F9.
-- Automatic translation of every incoming message is not implemented yet: translate incoming with F8 or F9.
+- If F8 says "nothing selected", some Firestorm windows do not expose the selection to a programmatic Ctrl+C: select the text, press Ctrl+C manually, then Ctrl+Shift+F9.
+- Automatic translation of every incoming message is not implemented yet: translate incoming with F8 or Ctrl+Shift+F9.
