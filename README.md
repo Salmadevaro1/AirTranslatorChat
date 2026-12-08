@@ -36,7 +36,7 @@
 
 - **Демо:** 14 дней, 100 сообщений в день. Нерастраченные сообщения на следующий день не переносятся.
 - **PRO:** L$500 — бессрочная лицензия, ключ приходит в IM после покупки на Second Life Marketplace.
-- Ключ вставляется в приложении кнопкой **«Лицензия»** (появится в следующем обновлении; в 0.1.1 приложение работает без ограничений в тестовом режиме).
+- Ключ вставляется кнопкой **«Лицензия»** внизу окна: вставь ключ (начинается с `ATC1-`) и нажми **«Активировать»**. Статус в шапке: DEMO или PRO.
 
 ## Требования
 
@@ -88,7 +88,7 @@ No manual copy-paste.
 
 - **Demo:** 14 days, 100 messages per day. Unused messages do not carry over to the next day.
 - **PRO:** L$500 lifetime license, key delivered in IM after purchase on the Second Life Marketplace.
-- The key is entered in the app with the **"Licence"** button (coming in the next update; in 0.1.1 the app runs unrestricted in test mode).
+- The key is entered with the **"Licence"** button at the bottom of the window: paste the key (it starts with `ATC1-`) and press **"Activate"**. The status is shown in the header: DEMO or PRO.
 
 ## Requirements
 
