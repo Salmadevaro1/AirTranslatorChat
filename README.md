@@ -1,0 +1,103 @@
+# Air Translator Chat
+
+Переводчик сообщений для Second Life: пишешь в IM на своём языке — собеседник получает перевод на своём.
+
+---
+
+## Как это работает — простыми словами
+
+1. Открой в Second Life окно IM (или локальный чат) с человеком, с которым общаешься.
+2. Напиши сообщение, как обычно, и нажми **F7**.
+3. Приложение само:
+   - берёт текст из поля ввода,
+   - переводит его на язык собеседника,
+   - вставляет перевод обратно,
+   - отправляет сообщение.
+   Ты видишь, как твоё сообщение уходит уже на его языке.
+4. Тебе ответили на иностранном? Выдели сообщение мышью и нажми **F8** — появится окно с оригиналом и переводом.
+
+Ничего копировать и вставлять вручную не нужно.
+
+## Установка
+
+1. Скачай `AirTranslatorChat-Setup-...exe` из раздела **Releases**.
+2. Запусти установщик (права администратора не нужны).
+3. Запусти «Air Translator Chat» с рабочего стола.
+
+## Настройки
+
+- **Мой язык** — на какой язык переводить входящие сообщения.
+- **Язык собеседника** — «авто»: определяется по его сообщениям и запоминается для каждого окна/контакта. Можно выбрать вручную.
+- **Горячие клавиши** — переназначаются: нажми на кнопку с клавишей и введи новое сочетание.
+- **RU / EN** — переключатель языка интерфейса в правом верхнем углу.
+- **Ещё** — о программе и ссылка на наш голосовой переводчик Air Translator.
+
+## Демо и PRO
+
+- **Демо:** 14 дней, 100 сообщений в день. Нерастраченные сообщения на следующий день не переносятся.
+- **PRO:** L$500 — бессрочная лицензия, ключ приходит в IM после покупки на Second Life Marketplace.
+- Ключ вставляется в приложении кнопкой **«Лицензия»** (появится в следующем обновлении; в 0.1.1 приложение работает без ограничений в тестовом режиме).
+
+## Требования
+
+- Windows 10/11 (64-bit)
+- Интернет для перевода
+- Firestorm или другой вьюер Second Life
+
+## Ограничения
+
+- F7 работает с активным полем ввода: курсор должен быть в поле чата/IM.
+- F8 переводит выделенный текст — сначала выдели сообщение мышью.
+- Автоматического перевода каждого входящего сообщения пока нет: перевод входящих — по F8.
+
+---
+
+# English
+
+A chat translator for Second Life: type in your language in an IM — the other person receives the translation in theirs.
+
+## How it works — in plain words
+
+1. Open the IM (or local chat) window with the person you are talking to.
+2. Type your message as usual and press **F7**.
+3. The app:
+   - takes the text from the input field,
+   - translates it into the other person's language,
+   - puts the translation back,
+   - sends the message.
+   You just see your message going out already in their language.
+4. Got a reply in a foreign language? Select the message with the mouse and press **F8** — a window with the original and the translation appears.
+
+No manual copy-paste.
+
+## Install
+
+1. Download `AirTranslatorChat-Setup-...exe` from **Releases**.
+2. Run the installer (no administrator rights needed).
+3. Launch "Air Translator Chat" from the desktop.
+
+## Settings
+
+- **My language** — the language incoming messages are translated into.
+- **Their language** — "auto": detected from their messages and remembered per window/contact. You can also pick it manually.
+- **Hotkeys** — rebindable: click the key button and press a new shortcut.
+- **RU / EN** — interface language switch in the top-right corner.
+- **More** — about the app and a link to our voice translator Air Translator.
+
+## Demo and PRO
+
+- **Demo:** 14 days, 100 messages per day. Unused messages do not carry over to the next day.
+- **PRO:** L$500 lifetime license, key delivered in IM after purchase on the Second Life Marketplace.
+- The key is entered in the app with the **"Licence"** button (coming in the next update; in 0.1.1 the app runs unrestricted in test mode).
+
+## Requirements
+
+- Windows 10/11 (64-bit)
+- Internet for translation
+- Firestorm or another Second Life viewer
+
+## Limitations
+
+- F7 works with the active input field: the cursor must be in the chat/IM box.
+- F8 translates the selected text — select the message with the mouse first.
+- Automatic translation of every incoming message is not implemented yet: translate incoming with F8.
