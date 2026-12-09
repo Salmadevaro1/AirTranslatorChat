@@ -28,8 +28,9 @@
 
 - **Мой язык** — на какой язык переводить входящие сообщения.
 - **Язык собеседника** — «авто»: определяется по его сообщениям и запоминается для каждого окна/контакта. Можно выбрать вручную.
-- **Горячие клавиши** — переназначаются: нажми на кнопку с клавишей и введи новое сочетание.
+- **Горячие клавиши** — переназначаются: нажми на кнопку с клавишей и введи новое сочетание. Принимаются только F1–F24 или сочетания с Ctrl/Alt/Shift; одиночные символы (запятая, цифра, буква) отклоняются. После смены клавиш лучше перезапустить приложение.
 - **Ctrl+Shift+F9** — перевод из буфера обмена: выдели текст в чате, нажми Ctrl+C, затем Ctrl+Shift+F9. Резервный способ, если F8 не копирует выделение. Сочетание выбрано так, чтобы не конфликтовать с F9 голосового Air Translator; его можно переназначить.
+- **Один экземпляр:** повторный запуск не открывает второе окно, а поднимает уже работающее приложение.
 - **RU / EN** — переключатель языка интерфейса в правом верхнем углу.
 - **Ещё** — о программе и ссылка на наш голосовой переводчик Air Translator.
 
@@ -82,8 +83,9 @@ No manual copy-paste.
 
 - **My language** — the language incoming messages are translated into.
 - **Their language** — "auto": detected from their messages and remembered per window/contact. You can also pick it manually.
-- **Hotkeys** — rebindable: click the key button and press a new shortcut.
+- **Hotkeys** — rebindable: click the key button and press a new shortcut. Only F1–F24 or combinations with Ctrl/Alt/Shift are accepted; single characters (comma, digit, letter) are rejected. After changing hotkeys, restarting the app is recommended.
 - **Ctrl+Shift+F9** — translate the clipboard: select text in chat, press Ctrl+C, then Ctrl+Shift+F9. Fallback if F8 cannot copy the selection. This shortcut does not clash with F9 of the voice Air Translator; it is rebindable.
+- **Single instance:** launching the app again does not open a second window — it raises the running one.
 - **RU / EN** — interface language switch in the top-right corner.
 - **More** — about the app and a link to our voice translator Air Translator.
 
