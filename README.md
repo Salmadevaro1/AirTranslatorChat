@@ -40,6 +40,11 @@
 - **PRO:** L$500 — бессрочная лицензия, ключ приходит в IM после покупки на Second Life Marketplace.
 - Ключ вставляется кнопкой **«Лицензия»** внизу окна: вставь ключ (начинается с `ATC1-`) и нажми **«Активировать»**. Статус в шапке: DEMO или PRO. Можно вставить всё сообщение из IM целиком или нажать «Вставить» — ключ найдётся сам.
 
+## Обновления
+
+- Приложение само проверяет обновления — раз в сутки при запуске и по кнопке «Проверить обновления».
+- Вышла новая версия — нажми **«Обновить сейчас»**: приложение скачает обновление, поставит его и перезапустится. Настройки и ключ сохраняются. Запасной путь — «Скачать вручную».
+
 ## Требования
 
 - Windows 10/11 (64-bit)
@@ -94,6 +99,11 @@ No manual copy-paste.
 - **Demo:** 1 day and 30 messages (from the first launch of the app), then translation stops until a PRO key is entered.
 - **PRO:** L$500 lifetime license, key delivered in IM after purchase on the Second Life Marketplace.
 - The key is entered with the **"Licence"** button at the bottom of the window: paste the key (it starts with `ATC1-`) and press **"Activate"**. The status is shown in the header: DEMO or PRO. You can paste the whole IM message or press "Paste" — the key is found automatically.
+
+## Updates
+
+- The app checks for updates by itself — once a day on start, and via the "Check for updates" button.
+- A new version is available — press **"Update now"**: the app downloads the update, installs it and restarts. Settings and the licence are kept. "Download manually" is the fallback.
 
 ## Requirements
 
